@@ -1,36 +1,59 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# shadcn/ui 테스트 페이지
 
-## Getting Started
+Next.js와 shadcn/ui를 사용한 프로젝트입니다.
 
-First, run the development server:
+## 프로젝트 정보
+
+- **Framework**: Next.js 16.0.3
+- **UI Library**: shadcn/ui
+- **Styling**: Tailwind CSS v4
+- **Language**: TypeScript
+
+## 설치된 컴포넌트
+
+### 폼 요소
+- Button, Input, Label, Textarea
+- Select, Checkbox, Radio Group, Switch
+- Form (react-hook-form 통합)
+
+### 레이아웃
+- Card, Dialog, Sheet
+- Tabs, Accordion
+- Navigation Menu, Dropdown Menu
+
+### 피드백 & 표시
+- Alert, Alert Dialog
+- Toast (Sonner)
+- Badge, Avatar
+- Progress, Skeleton
+
+### 유틸리티
+- Separator, Scroll Area
+- Tooltip, Popover
+- Command, Slider
+
+## 시작하기
 
 ```bash
+# 개발 서버 실행
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+
+# 빌드
+npm run build
+
+# 프로덕션 실행
+npm start
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+개발 서버: [http://localhost:3000](http://localhost:3000)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 다음 단계
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1. 피그마 디자인 파일 제공
+2. 디자인 토큰 추출 및 적용
+3. 커스텀 컴포넌트 구현
+4. 페이지 구성 및 라우팅
 
-## Learn More
+## GitHub
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Repository: https://github.com/lightweight-jpkim/shadcn_testpage
