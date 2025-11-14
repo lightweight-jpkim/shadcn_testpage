@@ -1,0 +1,214 @@
+/* Generated Design Tokens from Figma */
+:root {
+  --jp-test-color: #572c2c;
+
+  /* Box Shadows */
+  --shadow-2xs: 0px 1px 0px 0px #0000000d;
+  --shadow-xs: 0px 1px 2px 0px #0000000d;
+  --shadow-sm: 0px 1px 3px 0px #0000001a, 0px 1px 2px -1px #0000001a;
+  --shadow-md: 0px 4px 6px -1px #0000001a, 0px 2px 4px -2px #0000001a;
+  --shadow-lg: 0px 10px 15px -3px #0000001a, 0px 4px 6px -4px #0000001a;
+  --shadow-xl: 0px 20px 25px -5px #0000001a, 0px 8px 10px -6px #0000001a;
+  --shadow-2xl: 0px 25px 50px -12px #00000040;
+
+  /* Inset Shadows */
+  --inset-shadow-2xs: inset 0px 1px 0px 0px #0000000d;
+  --inset-shadow-xs: inset 0px 1px 1px 0px #0000000d;
+  --inset-shadow-sm: inset 0px 2px 4px 0px #0000000d;
+
+  /* Drop Shadows */
+  --drop-shadow-xs: drop-shadow(0px 1px 1px #0000000d);
+  --drop-shadow-sm: drop-shadow(0px 1px 2px #00000026);
+  --drop-shadow-md: drop-shadow(0px 3px 3px #0000001f);
+  --drop-shadow-lg: drop-shadow(0px 4px 4px #00000026);
+  --drop-shadow-xl: drop-shadow(0px 9px 7px #0000001a);
+  --drop-shadow-2xl: drop-shadow(0px 25px 25px #00000026);
+
+  /* Focus Shadows */
+  --focus-default: 0px 0px 0px 3px #a3a3a380;
+  --focus-destructive: 0px 0px 0px 3px #dc262633;
+
+  /* Font Weights */
+  --font-weight-geist-0: ExtraLight;
+  --font-weight-geist-1: Light;
+  --font-weight-geist-2: Regular;
+  --font-weight-geist-3: Medium;
+  --font-weight-geist-4: SemiBold;
+  --font-weight-geist-5: Bold;
+  --font-weight-geist-6: Black;
+  --font-weight-geist-7: ExtraBold;
+
+  /* Font Sizes */
+  --font-size-0: 12px;
+  --font-size-1: 14px;
+  --font-size-2: 16px;
+  --font-size-3: 18px;
+  --font-size-4: 20px;
+  --font-size-5: 24px;
+  --font-size-6: 30px;
+  --font-size-7: 36px;
+  --font-size-8: 48px;
+  --font-size-9: 60px;
+  --font-size-10: 72px;
+  --font-size-11: 96px;
+  --font-size-12: 128px;
+
+  /* Line Heights */
+  --line-height-12: 100%;
+  --line-height-13: 100%;
+  --line-height-14: 100%;
+  --line-height-15: 100%;
+  --line-height-16: 100%;
+  --line-height-17: 100%;
+  --line-height-18: 100%;
+  --line-height-19: 100%;
+  --line-height-20: 100%;
+  --line-height-21: 100%;
+  --line-height-22: 100%;
+  --line-height-23: 100%;
+  --line-height-37: 100%;
+  --line-height-38: 100%;
+  --line-height-39: 100%;
+  --line-height-40: 100%;
+  --line-height-41: 100%;
+  --line-height-42: 100%;
+  --line-height-43: 100%;
+  --line-height-44: 100%;
+  --line-height-45: 100%;
+  --line-height-46: 100%;
+  --line-height-47: 100%;
+  --line-height-48: 100%;
+  --line-height-62: 100%;
+  --line-height-63: 100%;
+  --line-height-64: 100%;
+  --line-height-65: 100%;
+  --line-height-66: 100%;
+  --line-height-67: 100%;
+  --line-height-68: 100%;
+  --line-height-69: 100%;
+  --line-height-70: 100%;
+  --line-height-71: 100%;
+  --line-height-72: 100%;
+  --line-height-73: 100%;
+  --line-height-86: 100%;
+  --line-height-87: 100%;
+  --line-height-88: 100%;
+  --line-height-89: 100%;
+  --line-height-90: 100%;
+  --line-height-91: 100%;
+  --line-height-92: 100%;
+  --line-height-93: 100%;
+  --line-height-94: 100%;
+  --line-height-95: 100%;
+  --line-height-96: 100%;
+  --line-height-97: 100%;
+  --line-height-110: 100%;
+  --line-height-111: 100%;
+  --line-height-112: 100%;
+  --line-height-113: 100%;
+  --line-height-114: 100%;
+  --line-height-115: 100%;
+  --line-height-116: 100%;
+  --line-height-117: 100%;
+  --line-height-118: 100%;
+  --line-height-119: 100%;
+  --line-height-120: 100%;
+  --line-height-121: 100%;
+  --line-height-134: 100%;
+  --line-height-135: 100%;
+  --line-height-136: 100%;
+  --line-height-137: 100%;
+  --line-height-138: 100%;
+  --line-height-139: 100%;
+  --line-height-140: 100%;
+  --line-height-141: 100%;
+  --line-height-142: 100%;
+  --line-height-143: 100%;
+  --line-height-144: 100%;
+  --line-height-145: 100%;
+  --line-height-158: 100%;
+  --line-height-159: 100%;
+  --line-height-160: 100%;
+  --line-height-161: 100%;
+  --line-height-162: 100%;
+  --line-height-163: 100%;
+  --line-height-164: 100%;
+  --line-height-165: 100%;
+  --line-height-166: 100%;
+  --line-height-167: 100%;
+  --line-height-168: 100%;
+  --line-height-169: 100%;
+  --line-height-182: 100%;
+  --line-height-183: 100%;
+  --line-height-184: 100%;
+  --line-height-185: 100%;
+  --line-height-186: 100%;
+  --line-height-187: 100%;
+  --line-height-188: 100%;
+  --line-height-189: 100%;
+  --line-height-190: 100%;
+  --line-height-191: 100%;
+  --line-height-192: 100%;
+  --line-height-193: 100%;
+  --line-height-206: 100%;
+  --line-height-207: 100%;
+  --line-height-208: 100%;
+  --line-height-209: 100%;
+  --line-height-210: 100%;
+  --line-height-211: 100%;
+  --line-height-212: 100%;
+  --line-height-213: 100%;
+  --line-height-214: 100%;
+  --line-height-215: 100%;
+  --line-height-216: 100%;
+  --line-height-228: 100%;
+  --line-height-229: 100%;
+  --line-height-230: 100%;
+  --line-height-231: 100%;
+  --line-height-232: 100%;
+  --line-height-233: 100%;
+  --line-height-234: 100%;
+  --line-height-235: 100%;
+  --line-height-236: 100%;
+  --line-height-237: 100%;
+  --line-height-238: 100%;
+  --line-height-250: 100%;
+  --line-height-251: 100%;
+  --line-height-252: 100%;
+  --line-height-253: 100%;
+  --line-height-254: 100%;
+  --line-height-255: 100%;
+  --line-height-256: 100%;
+  --line-height-257: 100%;
+  --line-height-258: 100%;
+  --line-height-259: 100%;
+  --line-height-260: 100%;
+  --line-height-272: 100%;
+  --line-height-273: 100%;
+  --line-height-274: 100%;
+  --line-height-275: 100%;
+  --line-height-276: 100%;
+  --line-height-277: 100%;
+  --line-height-278: 100%;
+  --line-height-279: 100%;
+  --line-height-280: 100%;
+  --line-height-281: 100%;
+  --line-height-282: 100%;
+  --line-height-294: 100%;
+  --line-height-295: 100%;
+  --line-height-296: 100%;
+  --line-height-297: 100%;
+  --line-height-298: 100%;
+  --line-height-299: 100%;
+  --line-height-300: 100%;
+  --line-height-301: 100%;
+  --line-height-302: 100%;
+  --line-height-303: 100%;
+  --line-height-304: 100%;
+
+  /* Letter Spacing */
+  --letter-spacing-0: 0%;
+  --letter-spacing-1: 0;
+}
+
+/* Typography Classes */
